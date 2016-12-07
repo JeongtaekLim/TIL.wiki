@@ -1,4 +1,4 @@
-# Django login project - day 1
+# Day 1
 Try to make welcome page with login session & bootstrap.
 What I want to do is Just write some tips and informations for next time.
 I don't want to use my time for research about my project whether it is large or small.
