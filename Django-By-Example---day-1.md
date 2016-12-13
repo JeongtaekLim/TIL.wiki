@@ -18,6 +18,10 @@ If you want to start mysite,
 ```
 $ django-admin startproject mysite
 ```
+When you have to add new app,
+```
+$ python manage.py startapp blog
+```
 ```
 DATABASES = {
 'default': {
