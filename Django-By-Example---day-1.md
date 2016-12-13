@@ -14,7 +14,10 @@ Also you may need mysqlclient for using MySQL
 ```
 $ pip install mysqlclient
 ```
-
+If you want to start mysite, 
+```
+$ django-admin startproject mysite
+```
 ```
 DATABASES = {
 'default': {
