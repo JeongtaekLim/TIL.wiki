@@ -26,7 +26,7 @@ $ python manage.py startapp blog
 DATABASES = {
 'default': {
     'ENGINE': 'django.db.backends.mysql',
-    'NAME': 'testdb',   // Name of database instance
+    'NAME': 'testdb',   # Name of database instance
     'HOST': '127.0.0.1',
     'PORT': '3306',
     'USER': 'root',
