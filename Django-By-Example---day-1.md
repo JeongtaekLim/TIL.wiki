@@ -1,4 +1,5 @@
 ``Init Project``, ``Model Migration``, ``Play with QuerySet``
+
 New start with book 'Django By Example'
 
 ### Init of project
