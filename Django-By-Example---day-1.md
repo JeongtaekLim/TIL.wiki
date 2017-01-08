@@ -1,4 +1,3 @@
-# Django login project - day 2
 New start with book 'Django By Example'
 
 ### Init of project
