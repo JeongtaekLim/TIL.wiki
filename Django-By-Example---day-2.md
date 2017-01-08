@@ -1,4 +1,4 @@
-In privious lecture, we studied how to make simple blog application to basi project.
+In privious lecture, we studied how to make simple blog application to basic project.
 In this time, we will figure it out in detail ourselves.
 
 As you already know, an app require below things for acting with user.
