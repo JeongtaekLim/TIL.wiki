@@ -45,6 +45,12 @@ $ mysql -u root -p
 ```
 # usermod -aG sudo username
 ```
+5. If you have no username information in shell,
+```
+# getent passwd username
+# chsh -s /bin/bash
+# sudo chsh -s /bin/bash username
+```
 
 ### File Owner Change - Linux
 If you want to change file owner,
