@@ -1,7 +1,7 @@
 ### Contents
 - [Init Project](https://github.com/JeongTaekLim/TIL/wiki/Init,-Migration,-Queryset#init-of-project)
-- [Model Migration](https://github.com/JeongTaekLim/TIL/wiki/Init,-Migration,-Queryset#Model Migration)
-- Play with Queryset
+- [Model Migration](https://github.com/JeongTaekLim/TIL/wiki/Init,-Migration,-Queryset#model-migration)
+- [Play with Queryset](https://github.com/JeongTaekLim/TIL/wiki/Init,-Migration,-Queryset#play-with-queryset)
 
 New start with book 'Django By Example'
 
