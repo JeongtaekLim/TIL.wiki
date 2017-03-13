@@ -1,5 +1,5 @@
 ### Contents
-- Init Project
+- [Init Project] ### Wiki - Init of project
 - Model Migration
 - Play with Queryset
 
