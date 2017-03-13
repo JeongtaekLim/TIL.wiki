@@ -37,7 +37,7 @@ DATABASES = {
     'PASSWORD': 'password',
 }}
 ```
-### Model migration
+### Model Migration
 * Make migration
 As a result of below command, you can see raw SQL in ``blog/migrations/``
 ```
